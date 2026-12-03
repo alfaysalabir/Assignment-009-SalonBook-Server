@@ -81,3 +81,7 @@ ADMIN_EMAIL
 ## Deployment (Vercel)
 
 `vercel.json` is included. Add the environment variables in Vercel, deploy, then create a Stripe webhook endpoint pointing to `https://<your-server>/api/webhooks/stripe` with the events `checkout.session.completed`, `checkout.session.async_payment_succeeded` and `checkout.session.async_payment_failed`.
+
+## Server Site
+
+https://salonbookserver.vercel.app
